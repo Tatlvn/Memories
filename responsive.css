@@ -1,0 +1,169 @@
+/* ===============================
+   NAV
+================================ */
+@media (max-width: 900px) {
+  nav {
+    padding: 0 20px;
+  }
+
+  .nav-center {
+    display: none;
+  }
+
+  .btn-nav {
+    padding: 8px 14px;
+    font-size: .65rem;
+  }
+
+  .nav-avatar {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* ===============================
+   HERO
+================================ */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: calc(var(--nav-h) + 20px) 20px 40px;
+    gap: 40px;
+  }
+
+  .hero-right {
+    height: 420px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-desc {
+    font-size: .85rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-stats {
+    gap: 20px;
+  }
+}
+
+/* ===============================
+   FEATURED
+================================ */
+@media (max-width: 900px) {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feat-main {
+    aspect-ratio: 16/10;
+  }
+}
+
+/* ===============================
+   GALLERY
+================================ */
+@media (max-width: 900px) {
+  .gallery-wrap {
+    padding: 80px 20px;
+  }
+
+  .gallery-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .masonry {
+    columns: 2;
+  }
+}
+
+@media (max-width: 500px) {
+  .masonry {
+    columns: 1;
+  }
+}
+
+/* ===============================
+   ALBUMS
+================================ */
+@media (max-width: 900px) {
+  .albums-wrap {
+    padding: 60px 20px;
+  }
+
+  .albums-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .albums-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===============================
+   TIMELINE
+================================ */
+@media (max-width: 700px) {
+  .tl-item {
+    grid-template-columns: 1fr;
+  }
+
+  .tl-left {
+    text-align: left;
+  }
+
+  .tl-item::before {
+    display: none;
+  }
+
+  .tl-right {
+    padding-left: 0;
+  }
+
+  .tl-right::before {
+    display: none;
+  }
+}
+
+/* ===============================
+   MODAL
+================================ */
+@media (max-width: 600px) {
+  .modal {
+    padding: 28px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .avp-gif-row,
+  .avp-static-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===============================
+   FOOTER
+================================ */
+@media (max-width: 700px) {
+  footer {
+    padding: 30px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-links {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}
